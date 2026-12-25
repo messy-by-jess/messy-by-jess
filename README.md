@@ -1,18 +1,20 @@
-# messy-by-jess
+<p align="center">
+  <img src="banner.png" alt="messy-by-jess, writer and maker, beside a pixel constellation" width="100%">
+</p>
 
-**writer | maker**
+<p align="center">
+I'm Jess. I explain how things work for a living,<br>
+and after work I try to make a few things work myself.<br>
+This is where I keep the code and the notes, mistakes included. ♡
+</p>
 
-I'm Jess. I explain how things work for a living, and after work I try to make a few things work myself.
+<p align="center">
+  <a href="https://messy-by-jess.github.io/"><img src="https://img.shields.io/badge/✦_website-000000?style=for-the-badge" alt="website, projects and writing"></a>
+  <a href="https://github.com/messy-by-jess/electronics-projects"><img src="https://img.shields.io/badge/✦_code-000000?style=for-the-badge" alt="electronics projects code"></a>
+  <a href="https://instagram.com/messybyjess"><img src="https://img.shields.io/badge/✦_instagram-000000?style=for-the-badge" alt="builds in progress on instagram"></a>
+</p>
 
-This is where I keep the code and the notes, mistakes included.
-
-## Around the web
-
-- [messy-by-jess.github.io](https://messy-by-jess.github.io/) for projects and writing
-- [electronics-projects](https://github.com/messy-by-jess/electronics-projects) for the code
-- [@messybyjess](https://instagram.com/messybyjess) for builds in progress
-
-## Skills
+## ✦ Skills
 
 **Writing**
 - Datasheets, manuals and API docs
