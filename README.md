@@ -1,16 +1,25 @@
-## Hi there 👋
+# messy-by-jess
 
-<!--
-**messy-by-jess/messy-by-jess** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**writer | maker**
 
-Here are some ideas to get you started:
+I'm Jess. I explain how things work for a living, and after work I try to make a few things work myself.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This is where I keep the code and the notes, mistakes included.
+
+## Around the web
+
+- [messy-by-jess.github.io](https://messy-by-jess.github.io/) for projects and writing
+- [electronics-projects](https://github.com/messy-by-jess/electronics-projects) for the code
+- [@messybyjess](https://instagram.com/messybyjess) for builds in progress
+
+## Skills
+
+**Writing**
+- Datasheets, manuals and API docs
+- Docs-as-code
+- Markdown, GitLab and SVN
+
+**Making** (still learning)
+- ESP32 with Arduino IDE
+- Sensors, LEDs, buzzers and small screens
+- Breadboarding and soldering
