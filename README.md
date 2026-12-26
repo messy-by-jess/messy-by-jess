@@ -4,7 +4,7 @@
 
 **writer | maker**
 
-I explain how things work for a living, and after work I try to make a few things work myself.
+I explain how things work for a living as a technical writer 👩‍💻, and after work I try to make a few things work myself 🔌.
 
 This is where I keep the code and the notes.
 
