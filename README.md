@@ -4,11 +4,11 @@
 
 **writer | maker**
 
-I'm Jess. I explain how things work for a living, and after work I try to make a few things work myself.
+I explain how things work for a living, and after work I try to make a few things work myself.
 
-This is where I keep the code and the notes, mistakes included.
+This is where I keep the code and the notes.
 
-## Around the web
+## Links
 
 - [messy-by-jess.github.io](https://messy-by-jess.github.io/) for projects and writing
 - [electronics-projects](https://github.com/messy-by-jess/electronics-projects) for the code
@@ -17,9 +17,9 @@ This is where I keep the code and the notes, mistakes included.
 ## Skills
 
 **Writing**
-- Datasheets, manuals and API docs
+- Datasheets, manuals, and API docs
 - Docs-as-code
-- Markdown, GitLab and SVN
+- Markdown, GitLab, and SVN
 
 **Making** (still learning)
 - ESP32 with Arduino IDE
